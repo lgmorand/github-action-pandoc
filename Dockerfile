@@ -1,4 +1,4 @@
-FROM pandoc/latex:2.6
+FROM pandoc/latex:3.7
 
 RUN apk update\
     && apk add texlive-full\
