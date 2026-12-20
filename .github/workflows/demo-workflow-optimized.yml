@@ -8,13 +8,13 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - uses: docker://lgmorand/github-action-pandoc:1.0.1
         with:
           args: "--standalone --output=readme.html README.md"
           
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: "Artifact"
           path: readme.html
